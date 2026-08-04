@@ -1,7 +1,12 @@
 [package]
-name = "legacy_conf"
-version = "0.1.0"
+name = "portable_legacy_conf"
+version = "1.0.0"
+authors = ["Kimiblock"]
 edition = "2024"
+rust-version = "1.97"
+documentation = "https://github.com/Kraftland/portable"
+description = "A serde deserialiser for legacy Portable sandbox configuration"
+repository = "https://github.com/Kimiblock/portable-legacyconf"
 
 [dependencies]
 serde = { version = "1.0.228", features = ["derive"] }
